@@ -1,0 +1,50 @@
+/* TarjetaContacto.module.css */
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/*  Card */
+.card {
+  color: black;
+  border-radius: 12px;
+  padding: 16px;
+  width: 100%;
+  max-width: 320px;  
+  text-align: center;
+  background-color: white;
+}
+
+.card:hover {
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+  transform: translateY(-3px);
+}
+
+/* Cuerpo */
+.cuerpo {
+  padding: 1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.nombre {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.telefono {
+  font-size: 0.6rem;
+  font-weight: 100;
+  color: #d684d9;
+  margin: 0;
+}

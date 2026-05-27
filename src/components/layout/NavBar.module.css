@@ -1,0 +1,14 @@
+.enlace {
+    text-decoration: none; 
+    color: #d684d9;        
+    font-weight: 600;
+    transition: all 0.3s ease; 
+    border-bottom: 2px solid transparent;
+    display: inline-block;
+    margin: 0 15px;       
+}
+
+.enlace:hover {
+    color: #d684d9;
+    border-bottom: 2px solid #2980b9; 
+}

@@ -1,0 +1,6 @@
+[
+{ "id": 1, "nombre": "Juego de Sabanas 200 hilos", "imagen": "/img/sabanas1.webp", "precio": 62999, "stock":10 },
+{ "id": 2, "nombre": "Acolchado Soft Chanel", "imagen": "/img/acolchado1.webp", "precio": 79999, "stock":10 },
+{ "id": 3, "nombre": "Paño escurridor", "imagen": "/img/paño1.webp", "precio": 7390, "stock":25 },
+{ "id": 4, "nombre": "Cesto rectangular", "imagen": "/img/cesto1.webp", "precio": 12999, "stock":20 }
+]
